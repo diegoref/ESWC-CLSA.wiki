@@ -1,4 +1,4 @@
-<span style="text-align: justify;">The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area. The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area. The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area</span>
+The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area. 
 
 ###  Background and Relevance for the Semantic Web community
 As the Web rapidly evolves, Web users are evolving with it. In an era of social connectedness, people are becoming increasingly enthusiastic about interacting, sharing, and collaborating through social networks, online communities, blogs, Wikis, and other online collaborative media. In recent years, this collective intelligence has spread to many different areas, with particular focus on fields related to everyday life such as commerce, tourism, education, and health, causing the size of the Social Web to expand exponentially.
@@ -72,7 +72,7 @@ to work for annotation in the [CrowdFlower](http://www.crowdflower.com/) tasks w
 Below, the input and output formats for the different tasks are presented. Both the input and the output syntaxes (presented in the next section) have been inspired to the ones used in the SemEval 2015 Workshop.
 
 ###Elementary Task
-`<review rid="348" polarity="positive">`
+```<review rid="348" polarity="positive">```
   `Most everything is fine with this machine: speed, capacity, build.`
 `</review>`
 `<review rid="349" polarity="negative">`
