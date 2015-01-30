@@ -97,21 +97,13 @@ In the training set every attributes will be filled, while in the test set, the 
 
 ###Advanced Task #2
 `<sentence id="348:0">`
-
     `<text>Last night at the theatre I remember John`
-
     `was disappointed with Mary to not have worn the ring he bought her</text>`
-
     `<Frame>`
-
         `<holder>John</holder>`
-
         `<topic>Mary</topic>`
-
         `<oew>was disappointed</oew>`
-
     `</Frame>`
-
 `</sentence>`
 
 In the training set every attributes will be filled, while in the test set, the “Frame” tag will be empty and it must be completed by the participant.
