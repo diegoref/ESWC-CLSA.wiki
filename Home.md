@@ -76,8 +76,8 @@ Below, the input and output formats for the different tasks are presented. Both 
         Most everything is fine with this machine: speed, capacity, build.
     </review>
     <review rid="349" polarity="negative">
-        The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,
-        such as Yahoo!Mail.
+        The only thing I don’t understand is that the resolution of the screen 
+        isn’t high enough for some pages, such as Yahoo!Mail.
     </review>
     <review rid="350" polarity="negative">
        The screen takes some getting use to, because it is smaller than the laptop.
@@ -101,7 +101,8 @@ In the training set every attributes will be filled, while in the test set, the 
         </Opinions>
     </sentence>
     <sentence id="277:2">
-        <text>The screen takes some getting use to, because it is smaller than the laptop.</text>
+        <text>The screen takes some getting use to, because it is smaller than
+            the laptop.</text>
         <Opinions>
             <Opinion aspect="SCREEN" polarity="negative"/>
         </Opinions>
