@@ -23,7 +23,7 @@ A call for contributions will be prepared according to ESWC challenge track guid
 
 2. Paper: containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, and how the semantics has been employed.
 
-3. Web Access: applications can either be accessible via the web or down- loadable. If an application is not 
+3. Web Access: applications can either be accessible via the web or downloadable. If an application is not 
 publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
 
 ### Possible Important Dates
@@ -36,7 +36,7 @@ This challenge focuses on the introduction, presentation, and discussion of nove
 The submitted systems must provide an output according to Semantic Web standards (RDF, OWL, etc.). Systems must have a semantic flavor (e.g., by making use of Linked Data or known semantic networks within their core functionalities) and authors need to show how the introduction of semantics improves the precision of their methods. Existing natural language processing methods or statistical approaches can be used too as long as the semantics plays a role within the core approach and improves the precision (engines based merely on syntax/word-count will be excluded from the competition). The target language is English and multi-language capabilities are a plus.
 
 ### Tasks
-The Concept-Level Sentiment Analysis Challenge is defined in terms of differ- ent tasks. The first task is elementary whereas the others are more advanced. In order to be accepted for the challenge, each system has to deal with the first task.
+The Concept-Level Sentiment Analysis Challenge is defined in terms of different tasks. The first task is elementary whereas the others are more advanced. In order to be accepted for the challenge, each system has to deal with the first task.
 
 ### Elementary Task: Polarity Detection
 The basic task of the challenge is binary polarity detection. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure of detected polarity values (positive OR negative) for each review of the evaluation dataset. The problem of subjectivity detection is not addressed within this Challenge, hence participants can assume that there will be no neutral reviews.
