@@ -34,10 +34,10 @@ The Concept-Level Sentiment Analysis Challenge is defined in terms of differ- en
 The basic task of the challenge is binary polarity detection. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure of detected polarity values (positive OR negative) for each review of the evaluation dataset. The problem of subjectivity detection is not addressed within this Challenge, hence participants can assume that there will be no neutral reviews.
 
 ### Advanced Task #1: Aspect-Based Sentiment Analysis
-The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Elementary Task an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as ‘speaker’, ‘touchscreen’, ‘camera’, etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 Task122.
+The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Elementary Task an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as ‘speaker’, ‘touchscreen’, ‘camera’, etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 Task12 [www.alt.qcri.org/semeval2015/task12/].
 
 ### Advanced Task #2: Frame entities Identification
-The Challenge focuses on sentiment analysis at concept-level. This means that the proposed engines must work beyond word/syntax level, hence ad- dressing a concepts/semantics perspective. This task will evaluate the capa- bility of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as The mayor is loved by the people in the city, but he has been criticized by the state government3, an approach should be able to identify that the people and state government are the opinion holders, is loved and has been criticized represent the opinion concepts, The mayor identifies a topic of the opinion. The proposed engines will be evaluated according to precision, recall and F-measure.
+The Challenge focuses on sentiment analysis at concept-level. This means that the proposed engines must work beyond word/syntax level, hence addressing a concepts/semantics perspective. This task will evaluate the capability of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as The mayor is loved by the people in the city, but he has been criticized by the state government3, an approach should be able to identify that the people and state government are the opinion holders, is loved and has been criticized represent the opinion concepts, The mayor identifies a topic of the opinion. The proposed engines will be evaluated according to precision, recall and F-measure.
 
 ### Evaluation
 #### Subjective evaluation
@@ -52,90 +52,103 @@ For each system, reviewers will give a numerical score within the range [1-10] a
 For systems that can be tuned with different parameters, please indicate a range of up to 5 sets of settings. Settings with the best precision, recall, F-measure will be considered for judgment. The objective evaluation will be performed according to precision, recall, and F-measure analysis.
 
 ### Evaluation Dataset
-Systems will be evaluated against a testing dataset which will be released after a first-round of evaluation during the Conference. Participants are rec- ommended to train and/or test their own systems using the Blitzer Dataset4. Precision, recall, F1-measure for all the tasks will be computed automatically by a tool that will be available for download so that each participant will be able assess their methods and make sure the output produced by their system is in compliance with the input required by the script.
+Systems will be evaluated against a testing dataset which will be released after a first-round of evaluation during the Conference. Participants are recommended to train and/or test their own systems using the Blitzer Dataset. Precision, recall, F1-measure for all the tasks will be computed automatically by a tool that will be available for download so that each participant will be able assess their methods and make sure the output produced by their system is in compliance with the input required by the script.
 A new dataset for each task will be developed using CrowdFlower5 and annotating 10.000 reviews. The time required to develop and get people
 to work for annotation in the CrowdFlower tasks will be around one week for an approximate cost of 2-3K dollars. We plan to cover those expenses with sponsors that will be contacted during the challenge preparation or from our own institutions as research work. To keep low the annotating expenses, some of the CrowdFlower task might be annotated by internal people of the institutions of the challenge authors or of the authors of the submitted systems. The dataset will be then publicly available and published within a research paper according to the rules of the Conference. During the Conference days, a new testing dataset will be released and the output of each system and task gathered for the precision, recall, F1-measure assessment. The output of each system for each task will be correct as participants had the possibility to test their output with the available evaluation script using a similar input. This strategy has been used for several years by SemEval 2015 and it has been proven effective.
 
-Input and output format
+###Input and output format
 Below, the input and output formats for the different tasks are presented. Both the input and the output syntaxes (presented in the next section) have been inspired to the ones used in the SemEval 2015 Workshop.
 
-Elementary Task
-<review rid="348" polarity="positive">
-  Most everything is fine with this machine: speed, capacity, build.
-</review>
-<review rid="349" polarity="negative">
-  The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,
-  such as Yahoo!Mail.
-</review>
-<review rid="350" polarity="negative">
-  The screen takes some getting use to, because it is smaller than the laptop.
-</review>
-In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the partic- ipant.
+###Elementary Task
+`<review rid="348" polarity="positive">`
+  `Most everything is fine with this machine: speed, capacity, build.`
+`</review>`
+`<review rid="349" polarity="negative">`
+  `The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,`
+  `such as Yahoo!Mail.`
+`</review>`
+`<review rid="350" polarity="negative">`
+  `The screen takes some getting use to, because it is smaller than the laptop.`
+`</review>`
+In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
 
-<sentence id="348:0">
-    <text>Most everything is fine with this machine: speed, capacity, build.</text>
-    <Opinions>
-        <Opinion aspect="MACHINE" polarity="positive"/>
-    </Opinions>
-</sentence>
-<sentence id="348:1">
-    <text>The only thing I don’t understand is that the resolution of the
-          screen isn’t high enough for some pages, such as Yahoo!Mail.
-   </text>
-    <Opinions>
-        <Opinion aspect="SCREEN" polarity="negative"/>
-    </Opinions>
-</sentence>
-<sentence id="277:2">
-    <text>The screen takes some getting use to, because it is smaller than the laptop.</text>
-    <Opinions>
-        <Opinion aspect="SCREEN" polarity="negative"/>
-    </Opinions>
+###Advanced Task #1
+`<sentence id="348:0">`
+    `<text>Most everything is fine with this machine: speed, capacity, build.</text>`
+    `<Opinions>`
+        `<Opinion aspect="MACHINE" polarity="positive"/>`
+    `</Opinions>`
+`</sentence>`
+`<sentence id="348:1">`
+    `<text>The only thing I don’t understand is that the resolution of the`
+          `screen isn’t high enough for some pages, such as Yahoo!Mail.`
+   `</text>`
+    `<Opinions>`
+        `<Opinion aspect="SCREEN" polarity="negative"/>`
+    `</Opinions>`
+`</sentence>`
+`<sentence id="277:2">`
+    `<text>The screen takes some getting use to, because it is smaller than the laptop.</text>`
+    `<Opinions>`
+        `<Opinion aspect="SCREEN" polarity="negative"/>`
+    `</Opinions>`
 
 In the training set every attributes will be filled, while in the test set, the “Opinions” tag will be empty and it must be completed by the participant.
-Advanced Task #2
-<sentence id="348:0">
-    <text>Last night at the theatre I remember John
-    was disappointed with Mary to not have worn the ring he bought her</text>
-    <Frame>
-        <holder>John</holder>
-        <topic>Mary</topic>
-        <oew>was disappointed</oew>
-    </Frame>
-</sentence>
+
+###Advanced Task #2
+`<sentence id="348:0">`
+    `<text>Last night at the theatre I remember John`
+    `was disappointed with Mary to not have worn the ring he bought her</text>`
+    `<Frame>`
+        `<holder>John</holder>`
+        `<topic>Mary</topic>`
+        `<oew>was disappointed</oew>`
+    `</Frame>`
+`</sentence>`
+
 In the training set every attributes will be filled, while in the test set, the “Frame” tag will be empty and it must be completed by the participant.
 The output format is basically equivalent to the training set with the difference that the value for polarity, aspects and the associated polarity, holder, topics and oew will be automatically filled by the system.
 
-Judging and Prizes
+###Judging and Prizes
 We propose to award systems based on two criteria judged separately:
 1. Subjective: the system with the highest average score in items 1-4 above;
-8
 2. Objective: the system with the highest score in precision, recall and F-measure analysis.
-After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest scores within the subjective eval- uation and a number of systems with the highest scores within the objective evaluation will be the finalists and will have to present their work in a con- ference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the winners.
-Organizers
-• Mauro Dragoni, FBK, Italy (dragoni@fbk.eu)
-Mauro Dragoni is a post-doc researcher at the Fondazione Bruno Kessler in Trento since 2011. He received his Ph.D. degree in Computer Sci- ence from the Universit degli Studi di Milano in 2010 and his major research interests concern the Computational Intelligence and Knowl- edge Management fields applied to the Information Retrieval, Ontology Matching, and Sentiment Analysis topics. In particular, he focuses on applying state of the art research paradigms to the implementation of real-world knowledge management systems. In the first edition of the Conceptual-Level Sentiment Analysis Challenge held at ESWC2014, his system won the Aspect-Based Sentiment Analysis Task and the Most Innovative System awards.
-• Valentina Presutti, CNR, Italy (valentina.presutti@cnr.it). Valentina Presutti is a researcher at ISTC-CNR. She is an expert in se- mantic sentiment analysis and more in general in knowledge extraction and engineering for the Semantic Web. She published more than 60 ar- ticles about this topic in international journals and peer-reviewed con- ferences. She has extensive experience in organising scientific events, for example she served as Program Chair for Semantics 2012, ESWC 2013 and as General Chair for ESWC 2014, and as organisers of several workshops.
+
+After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest scores within the subjective evaluation and a number of systems with the highest scores within the objective evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the winners.
+
+###Organizers
+* Mauro Dragoni, FBK, Italy (dragoni@fbk.eu)
+Mauro Dragoni is a post-doc researcher at the Fondazione Bruno Kessler in Trento since 2011. He received his Ph.D. degree in Computer Science from the Università degli Studi di Milano in 2010 and his major research interests concern the Computational Intelligence and Knowledge Management fields applied to the Information Retrieval, Ontology Matching, and Sentiment Analysis topics. In particular, he focuses on applying state of the art research paradigms to the implementation of real-world knowledge management systems. In the first edition of the Conceptual-Level Sentiment Analysis Challenge held at ESWC2014, his system won the Aspect-Based Sentiment Analysis Task and the Most Innovative System awards.
+* Valentina Presutti, CNR, Italy (valentina.presutti@cnr.it). 
+Valentina Presutti is a researcher at ISTC-CNR. She is an expert in semantic sentiment analysis and more in general in knowledge extraction and engineering for the Semantic Web. She published more than 60 articles about this topic in international journals and peer-reviewed conferences. She has extensive experience in organising scientific events, for example she served as Program Chair for Semantics 2012, ESWC 2013 and as General Chair for ESWC 2014, and as organisers of several workshops.
 9
-• Diego Reforgiato Recupero, CNR, Italy (diego.reforgiato@istc.cnr.it) Diego Reforgiato Recupero is a programmer, software developer, au- tomation and ICT expert. In 2005 he was awarded a 3 year Post Doc fellowship with the University of Maryland where he won the Computer World Horizon Award 2006 in the USA for the best research project on OASYS, an opinion analysis system that was commercialized by SentiMetrix. In 2012 he got to the winning podium of the Startup Weekend event held in Catania with a pitch and demo related to Opin- ion, an opinion analysis platform. In 2014, at ESWC2014 he co-chaired the Semantic Sentiment Analysis Workshop and the Conceptual-Level Sentiment Analysis Challenge.
-Challenge Committee
-• Davide Buscaldi, Universit ́e Paris 13 (France)
-• Aldo Gangemi, Universit ́e Paris 13 (France)
-• Newton Howard, MIT Media Laboratory (USA)
-• Cheng Xiang Zhai, University of Illinois at Urbana-Champaign (USA)
+• Diego Reforgiato Recupero, CNR, Italy (diego.reforgiato@istc.cnr.it) 
+Diego Reforgiato Recupero is a programmer, software developer, automation and ICT expert. In 2005 he was awarded a 3 year Post Doc fellowship with the University of Maryland where he won the Computer World Horizon Award 2006 in the USA for the best research project on OASYS, an opinion analysis system that was commercialized by SentiMetrix. In 2012 he got to the winning podium of the Startup Weekend event held in Catania with a pitch and demo related to Opinion, an opinion analysis platform. In 2014, at ESWC2014 he co-chaired the Semantic Sentiment Analysis Workshop and the Conceptual-Level Sentiment Analysis Challenge.
+
+### Challenge Committee
+* Davide Buscaldi, Universit ́e Paris 13 (France)
+* Aldo Gangemi, Universit ́e Paris 13 (France)
+* Newton Howard, MIT Media Laboratory (USA)
+* Cheng Xiang Zhai, University of Illinois at Urbana-Champaign (USA)
+
 Challenge committee will be finalized after the submission of the systems to ensure that no conflict of interests between participants and committee will exist.
-Program Committee
-• Rada Mihalcea, University of North Texas (USA)
-• Ping Chen, University of Houston-Downtown (USA)
-• Yongzheng Zhang, LinkedIn Inc. (USA)
-• Giuseppe Di Fabbrizio, Amazon Inc. (USA)
-• Soujanya Poria, Nanyang Technological University (Singapore) • Yunqing Xia, Tsinghua University (China)
-10
-• Rui Xia, Nanjing University of Science and Technology (China) • Jane Hsu, National Taiwan University (Taiwan)
-• Rafal Rzepka, Hokkaido University (Japan)
-• Amir Hussain, University of Stirling (UK)
-• Alexander Gelbukh, National Polytechnic Institute (Mexico) • Bjoern Schuller, Technical University of Munich (Germany) • Amitava Das, Samsung Research India (India)
+
+### Program Committee
+* Rada Mihalcea, University of North Texas (USA)
+* Ping Chen, University of Houston-Downtown (USA)
+* Yongzheng Zhang, LinkedIn Inc. (USA)
+* Giuseppe Di Fabbrizio, Amazon Inc. (USA)
+* Soujanya Poria, Nanyang Technological University (Singapore) 
+* Yunqing Xia, Tsinghua University (China)
+* Rui Xia, Nanjing University of Science and Technology (China) 
+* Jane Hsu, National Taiwan University (Taiwan)
+* Rafal Rzepka, Hokkaido University (Japan)
+* Amir Hussain, University of Stirling (UK)
+* Alexander Gelbukh, National Polytechnic Institute (Mexico) 
+* Bjoern Schuller, Technical University of Munich (Germany) 
+* Amitava Das, Samsung Research India (India)
 • Dipankar Das, National Institute of Technology (India)
 • Carlo Strapparava, Fondazione Bruno Kessler (Italy)
-• Stefano Squartini, Marche Polytechnic University (Italy) • Cristina Bosco, University of Torino (Italy)
+• Stefano Squartini, Marche Polytechnic University (Italy) 
+* Cristina Bosco, University of Torino (Italy)
 • Paolo Rosso, Technical University of Valencia (Spain)
