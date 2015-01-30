@@ -1,0 +1,1 @@
+The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area.
