@@ -40,17 +40,18 @@ The output of this Task will be a set of aspects of the reviewed product and a b
 The Challenge focuses on sentiment analysis at concept-level. This means that the proposed engines must work beyond word/syntax level, hence ad- dressing a concepts/semantics perspective. This task will evaluate the capa- bility of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as The mayor is loved by the people in the city, but he has been criticized by the state government3, an approach should be able to identify that the people and state government are the opinion holders, is loved and has been criticized represent the opinion concepts, The mayor identifies a topic of the opinion. The proposed engines will be evaluated according to precision, recall and F-measure.
 
 ### Evaluation
-### Subjective evaluation
+#### Subjective evaluation
 A subjective evaluation will be performed by the members of the Advisory Board.
 For each system, reviewers will give a numerical score within the range [1-10] and details motivating their choice. The scores will be given to the following aspects:
 1. Use of common-sense knowledge and semantics;
 2. Computational time;
 3. Graphical interface - including the number of features that is possible to query, usability of the system, appealing of the user interface;
-4. Innovative nature of the approach including multi-language capabili- ties.
+4. Innovative nature of the approach including multi-language capabilities.
 
-Objective evaluation
+### Objective evaluation
 For systems that can be tuned with different parameters, please indicate a range of up to 5 sets of settings. Settings with the best precision, recall, F-measure will be considered for judgment. The objective evaluation will be performed according to precision, recall, and F-measure analysis.
-Evaluation Dataset
+
+### Evaluation Dataset
 Systems will be evaluated against a testing dataset which will be released after a first-round of evaluation during the Conference. Participants are rec- ommended to train and/or test their own systems using the Blitzer Dataset4. Precision, recall, F1-measure for all the tasks will be computed automatically by a tool that will be available for download so that each participant will be able assess their methods and make sure the output produced by their system is in compliance with the input required by the script.
 A new dataset for each task will be developed using CrowdFlower5 and annotating 10.000 reviews. The time required to develop and get people
 to work for annotation in the CrowdFlower tasks will be around one week for an approximate cost of 2-3K dollars. We plan to cover those expenses with sponsors that will be contacted during the challenge preparation or from our own institutions as research work. To keep low the annotating expenses, some of the CrowdFlower task might be annotated by internal people of the institutions of the challenge authors or of the authors of the submitted systems. The dataset will be then publicly available and published within a research paper according to the rules of the Conference. During the Conference days, a new testing dataset will be released and the output of each system and task gathered for the precision, recall, F1-measure assessment. The output of each system for each task will be correct as participants had the possibility to test their output with the available evaluation script using a similar input. This strategy has been used for several years by SemEval 2015 and it has been proven effective.
