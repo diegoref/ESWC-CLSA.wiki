@@ -21,7 +21,7 @@ publicly accessible, password must be provided for reviewers. A short set of ins
 ### Possible Important Dates
 * **March 3, 2015, 23:59 CET**: Submission due
 * **April 9, 2015, 23:59 CET**: Notification
-* **May 31-4, 2015**: The Challenge takes place at ESWC-15
+* **May 31 - June 4, 2015**: The Challenge takes place at ESWC-15
 
 ### Challenge Criteria
 This challenge focuses on the introduction, presentation, and discussion of novel approaches to concept-level sentiment analysis. Participants will have to design a concept-level opinion-mining engine that exploits Semantic Web knowledge bases, e.g., ontologies, DBpedia, etc., to perform multi-domain sentiment analysis. The main motivation for this challenge is to go beyond a mere word-level analysis of natural language text and provide novel concept-level tools and techniques that allow a more efficient passage from (unstructured) natural language to (structured) machine-processable data in potentially any domain.
