@@ -72,52 +72,53 @@ to work for annotation in the [CrowdFlower](http://www.crowdflower.com/) tasks w
 Below, the input and output formats for the different tasks are presented. Both the input and the output syntaxes (presented in the next section) have been inspired to the ones used in the SemEval 2015 Workshop.
 
 ###Elementary Task
-    `<review rid="348" polarity="positive">`
-        `Most everything is fine with this machine: speed, capacity, build.`
-    `</review>`
-    `<review rid="349" polarity="negative">`
-        `The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,`
-        `such as Yahoo!Mail.`
-    `</review>`
-    `<review rid="350" polarity="negative">`
-       `The screen takes some getting use to, because it is smaller than the laptop.`
-    `</review>`
+    <review rid="348" polarity="positive">
+        Most everything is fine with this machine: speed, capacity, build.
+    </review>
+    <review rid="349" polarity="negative">
+        The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,
+        such as Yahoo!Mail.
+    </review>
+    <review rid="350" polarity="negative">
+       The screen takes some getting use to, because it is smaller than the laptop.
+    </review>`
 
 In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
 
 ###Advanced Task #1
-`<sentence id="348:0">`
-    `<text>Most everything is fine with this machine: speed, capacity, build.</text>`
-    `<Opinions>`
-        `<Opinion aspect="MACHINE" polarity="positive"/>`
-    `</Opinions>`
-`</sentence>`
-`<sentence id="348:1">`
-    `<text>The only thing I don’t understand is that the resolution of the`
-          `screen isn’t high enough for some pages, such as Yahoo!Mail.`
-   `</text>`
-    `<Opinions>`
-        `<Opinion aspect="SCREEN" polarity="negative"/>`
-    `</Opinions>`
-`</sentence>`
-`<sentence id="277:2">`
-    `<text>The screen takes some getting use to, because it is smaller than the laptop.</text>`
-    `<Opinions>`
-        `<Opinion aspect="SCREEN" polarity="negative"/>`
-    `</Opinions>`
+    <sentence id="348:0">
+        <text>Most everything is fine with this machine: speed, capacity, build.</text>
+        <Opinions>
+            <Opinion aspect="MACHINE" polarity="positive"/>
+            </Opinions>
+    </sentence>
+    <sentence id="348:1">
+        <text>The only thing I don’t understand is that the resolution of the
+            screen isn’t high enough for some pages, such as Yahoo!Mail.
+        </text>
+        <Opinions>
+            <Opinion aspect="SCREEN" polarity="negative"/>
+        </Opinions>
+    </sentence>
+    <sentence id="277:2">
+        <text>The screen takes some getting use to, because it is smaller than the laptop.</text>
+        <Opinions>
+            <Opinion aspect="SCREEN" polarity="negative"/>
+        </Opinions>
+    </sentence>
 
 In the training set every attributes will be filled, while in the test set, the “Opinions” tag will be empty and it must be completed by the participant.
 
 ###Advanced Task #2
-`<sentence id="348:0">`
-    `<text>Last night at the theatre I remember John`
-    `was disappointed with Mary to not have worn the ring he bought her</text>`
-    `<Frame>`
-        `<holder>John</holder>`
-        `<topic>Mary</topic>`
-        `<oew>was disappointed</oew>`
-    `</Frame>`
-`</sentence>`
+    <sentence id="348:0">
+        <text>Last night at the theatre I remember John
+            was disappointed with Mary to not have worn the ring he bought her</text>
+        <Frame>
+            <holder>John</holder>
+            <topic>Mary</topic>
+            <oew>was disappointed</oew>
+        </Frame>
+    </sentence>
 
 In the training set every attributes will be filled, while in the test set, the “Frame” tag will be empty and it must be completed by the participant.
 The output format is basically equivalent to the training set with the difference that the value for polarity, aspects and the associated polarity, holder, topics and oew will be automatically filled by the system.
