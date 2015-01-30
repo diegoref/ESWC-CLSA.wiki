@@ -7,14 +7,6 @@ The opportunity to automatically capture the opinions of the general public abou
 
 Concept-level sentiment analysis focuses on a semantic analysis of text through the use of web ontologies, semantic resources, or semantic networks, allowing the identification of opinion data which with only natural language techniques would be very difficult. By relying on large semantic knowledge bases, concept-level sentiment analysis steps away from blind use of keywords and word co-occurrence count, but rather relies on the implicit features associated with natural language concepts. Unlike purely syntactical techniques, concept-based approaches are able to detect also sentiments that are expressed in a subtle manner, e.g., through the analysis of concepts that do not explicitly convey any emotion, but which are implicitly linked to other concepts that do so.
 
-### Potential attendance
-This challenge would be the second edition of a successful event held at ESWC 2014. Last year the challenge had six successful submissions (10 intentional but not accepted because the proposed semantic engine did not look effective) and all teams attended the conference with at least one representative. Most of them came only for the challenge, i.e. they did not have any other commitment or contribution at the conference. This year, we expect to increase this number significantly as we have the opportunity to exploit lessons learnt from last year experience and participants’ feedback. In particular, one of the main issue was about the required input and output formats as many systems had to adapt to the required format in very short time. To address this issue, the organisers may propose similar input and output formats used at the SemEval 2015 Workshop. In fact, this possible solution has a twofold positive effect: 
-
-1. most of the teams potentially interested in this challenge usually participate in SemEval;
-
-2. having the same input format as SemEval may increase the chance of bringing teams from that community - that usually do not attend ESWC - to submit to our challenge and consequently join our community. 
-
-Moreover, the authors are proud to notice that the current edition of the SemEval 2015 Workshop includes a task taken from the former version of the Concept-Level Sentiment Analysis Challenge.
 
 ### Call for contributions: essentials
 A call for contributions will be prepared according to ESWC challenge track guidelines. It will require participant to submit their system as well as a paper describing their approach, which will undergo a peer-review process. Submissions must include:
