@@ -70,6 +70,7 @@ Below, the input and output formats for the different tasks are presented. Both 
 `<review rid="350" polarity="negative">`
   `The screen takes some getting use to, because it is smaller than the laptop.`
 `</review>`
+
 In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
 
 ###Advanced Task #1
@@ -99,8 +100,8 @@ In the training set every attributes will be filled, while in the test set, the 
 `<sentence id="348:0">`
     `<text>Last night at the theatre I remember John`
     `was disappointed with Mary to not have worn the ring he bought her</text>`
-    `<Frame>``
-        `<holder>John</holder>``
+    `<Frame>`
+        `<holder>John</holder>`
         `<topic>Mary</topic>`
         `<oew>was disappointed</oew>`
     `</Frame>`
