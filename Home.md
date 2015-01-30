@@ -90,7 +90,8 @@ In the training set every attributes will be filled, while in the test set, the 
 ###Advanced Task #1
 ```xml
     <sentence id="348:0">
-        <text>Most everything is fine with this machine: speed, capacity, build.</text>
+        <text>Most everything is fine with this machine: speed, 
+        capacity, build.</text>
         <Opinions>
             <Opinion aspect="MACHINE" polarity="positive"/>
             </Opinions>
@@ -118,7 +119,8 @@ In the training set every attributes will be filled, while in the test set, the 
 ```xml
     <sentence id="348:0">
         <text>Last night at the theatre I remember John
-            was disappointed with Mary to not have worn the ring he bought her</text>
+            was disappointed with Mary to not have worn the ring 
+            he bought her</text>
         <Frame>
             <holder>John</holder>
             <topic>Mary</topic>
