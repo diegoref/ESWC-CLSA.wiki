@@ -9,14 +9,22 @@ Concept-level sentiment analysis focuses on a semantic analysis of text through 
 
 ### Potential attendance
 This challenge would be the second edition of a successful event held at ESWC 2014. Last year the challenge had six successful submissions (10 intentional but not accepted because the proposed semantic engine did not look effective) and all teams attended the conference with at least one representative. Most of them came only for the challenge, i.e. they did not have any other commitment or contribution at the conference. This year, we expect to increase this number significantly as we have the opportunity to exploit lessons learnt from last year experience and participants’ feedback. In particular, one of the main issue was about the required input and output formats as many systems had to adapt to the required format in very short time. To address this issue, the organisers may propose similar input and output formats used at the SemEval 2015 Workshop. In fact, this possible solution has a twofold positive effect: 
+
 1. most of the teams potentially interested in this challenge usually participate in SemEval;
-2. having the same input format as SemEval may increase the chance of bringing teams from that community - that usually do not attend ESWC - to submit to our challenge and consequently join our community. Moreover, the authors are proud to notice that the current edition of the SemEval 2015 Workshop includes a task taken from the former version of the Concept-Level Sentiment Analysis Challenge.
+
+2. having the same input format as SemEval may increase the chance of bringing teams from that community - that usually do not attend ESWC - to submit to our challenge and consequently join our community. 
+
+Moreover, the authors are proud to notice that the current edition of the SemEval 2015 Workshop includes a task taken from the former version of the Concept-Level Sentiment Analysis Challenge.
 
 ### Call for contributions: essentials
 A call for contributions will be prepared according to ESWC challenge track guidelines. It will require participant to submit their system as well as a paper describing their approach, which will undergo a peer-review process. Submissions must include:
+
 1. Abstract: no more than 200 words.
+
 2. Paper: containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, and how the semantics has been employed.
-3. Web Access: applications can either be accessible via the web or down- loadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
+
+3. Web Access: applications can either be accessible via the web or down- loadable. If an application is not 
+publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
 
 ### Possible Important Dates
 * **March 3, 2015, 23:59 CET**: Submission due
@@ -34,7 +42,7 @@ The Concept-Level Sentiment Analysis Challenge is defined in terms of differ- en
 The basic task of the challenge is binary polarity detection. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure of detected polarity values (positive OR negative) for each review of the evaluation dataset. The problem of subjectivity detection is not addressed within this Challenge, hence participants can assume that there will be no neutral reviews.
 
 ### Advanced Task #1: Aspect-Based Sentiment Analysis
-The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Elementary Task an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as ‘speaker’, ‘touchscreen’, ‘camera’, etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 Task12 [www.alt.qcri.org/semeval2015/task12/].
+The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Elementary Task an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as ‘speaker’, ‘touchscreen’, ‘camera’, etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 [Task12](www.alt.qcri.org/semeval2015/task12/).
 
 ### Advanced Task #2: Frame entities Identification
 The Challenge focuses on sentiment analysis at concept-level. This means that the proposed engines must work beyond word/syntax level, hence addressing a concepts/semantics perspective. This task will evaluate the capability of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as The mayor is loved by the people in the city, but he has been criticized by the state government3, an approach should be able to identify that the people and state government are the opinion holders, is loved and has been criticized represent the opinion concepts, The mayor identifies a topic of the opinion. The proposed engines will be evaluated according to precision, recall and F-measure.
