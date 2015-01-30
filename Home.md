@@ -72,16 +72,16 @@ to work for annotation in the [CrowdFlower](http://www.crowdflower.com/) tasks w
 Below, the input and output formats for the different tasks are presented. Both the input and the output syntaxes (presented in the next section) have been inspired to the ones used in the SemEval 2015 Workshop.
 
 ###Elementary Task
-    ```<review rid="348" polarity="positive">```
-        ```Most everything is fine with this machine: speed, capacity, build.```
-    ```</review>```
-    ```<review rid="349" polarity="negative">```
-        ```The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,```
-        ```such as Yahoo!Mail.```
-    ```</review>```
-    ```<review rid="350" polarity="negative">```
-       ```The screen takes some getting use to, because it is smaller than the laptop.```
-    ```</review>```
+    `<review rid="348" polarity="positive">`
+        `Most everything is fine with this machine: speed, capacity, build.`
+    `</review>`
+    `<review rid="349" polarity="negative">`
+        `The only thing I don’t understand is that the resolution of the screen isn’t high enough for some pages,`
+        `such as Yahoo!Mail.`
+    `</review>`
+    `<review rid="350" polarity="negative">`
+       `The screen takes some getting use to, because it is smaller than the laptop.`
+    `</review>`
 
 In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
 
