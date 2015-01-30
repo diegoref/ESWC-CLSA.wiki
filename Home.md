@@ -132,6 +132,13 @@ We propose to award systems based on two criteria judged separately:
 
 After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest scores within the subjective evaluation and a number of systems with the highest scores within the objective evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the winners.
 
+###How to Participate
+The following information has to be provided:
+* Abstract: no more than 200 words.
+* Description: It should contain the details of the system, including why the system is innovative, how it uses Semantic Web, which features or functions the system provides, what design choices were made and what lessons were learned. The description should also summarize how participants have addressed the evaluation tasks. Papers must be submitted in PDF format, following the style of the Springer's Lecture Notes in Computer Science ([LNCS](http://www.springer.com/computer/lncs/lncs+authors)) series, and not exceeding 12 pages in length.
+* Web Access: The application can either be accessible via the web or downloadable. If the application is not publicly accessible, password must be provided. A short set of instructions on how to use the application should be provided as well.
+
+
 ###Organizers
 * **Mauro Dragoni**, FBK, Italy (_dragoni@fbk.eu_)
 Mauro Dragoni is a post-doc researcher at the Fondazione Bruno Kessler in Trento since 2011. He received his Ph.D. degree in Computer Science from the Università degli Studi di Milano in 2010 and his major research interests concern the Computational Intelligence and Knowledge Management fields applied to the Information Retrieval, Ontology Matching, and Sentiment Analysis topics. In particular, he focuses on applying state of the art research paradigms to the implementation of real-world knowledge management systems. In the first edition of the Conceptual-Level Sentiment Analysis Challenge held at ESWC2014, his system won the Aspect-Based Sentiment Analysis Task and the Most Innovative System awards.
