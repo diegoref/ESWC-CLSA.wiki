@@ -1,6 +1,4 @@
-<center>Centered</center>
-
-The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area.
+<center>The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area.</center>
 
 ###  Background and Relevance for the Semantic Web community
 As the Web rapidly evolves, Web users are evolving with it. In an era of social connectedness, people are becoming increasingly enthusiastic about interacting, sharing, and collaborating through social networks, online communities, blogs, Wikis, and other online collaborative media. In recent years, this collective intelligence has spread to many different areas, with particular focus on fields related to everyday life such as commerce, tourism, education, and health, causing the size of the Social Web to expand exponentially.
