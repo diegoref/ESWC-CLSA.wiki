@@ -18,6 +18,8 @@ A call for contributions will be prepared according to ESWC challenge track guid
 3. Web Access: applications can either be accessible via the web or downloadable. If an application is not 
 publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
 
+Papers are submitted in PDF format via the [challenge's EasyChair submission pages](https://easychair.org/conferences/?conf=eswcclsa2015). 
+
 ### Possible Important Dates
 * **March 3, 2015, 23:59 CET**: Submission due
 * **April 9, 2015, 23:59 CET**: Notification
@@ -176,3 +178,7 @@ Challenge committee will be finalized after the submission of the systems to ens
 * Stefano Squartini, Marche Polytechnic University (Italy) 
 * Cristina Bosco, University of Torino (Italy)
 * Paolo Rosso, Technical University of Valencia (Spain)
+
+### MAILING LIST
+To ask questions and information please join our mailing list at http://groupspaces.com/ESWC2015-CLSA
+After you join the group, you can post messages to the mailing list address ESWC2015-CLSA@groupspaces.com
