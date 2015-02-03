@@ -180,5 +180,5 @@ Challenge committee will be finalized after the submission of the systems to ens
 * Paolo Rosso, Technical University of Valencia (Spain)
 
 ### MAILING LIST
-To ask questions and information please join our mailing list at http://groupspaces.com/ESWC2015-CLSA
+To ask questions and information please join our mailing list at http://groupspaces.com/ESWC2015-CLSA.
 After you join the group, you can post messages to the mailing list address ESWC2015-CLSA@groupspaces.com
