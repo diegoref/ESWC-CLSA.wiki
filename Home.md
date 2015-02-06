@@ -133,7 +133,7 @@ We propose to award systems based on two criteria judged separately:
 
 2. Objective: the system with the highest score in precision, recall and F-measure analysis; this will contribute to the overall judgement for 80%.
 
-After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the final standing.
+After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the final standing, combination of subjective and objective scores.
 
 ###How to Participate
 The following information has to be provided:
