@@ -58,7 +58,7 @@ For each system, reviewers will give a numerical score within the range [1-10] a
 For systems that can be tuned with different parameters, please indicate a range of up to 5 sets of settings. Settings with the best precision, recall, F-measure will be considered for judgment. The objective evaluation will be performed according to precision, recall, and F-measure analysis.
 
 ### Evaluation Dataset
-Systems will be evaluated against a testing dataset which will be released after a first-round of evaluation during the Conference. Participants are recommended to train and/or test their own systems using the [Blitzer Dataset](http://cs.jhu.edu/~mdredze/datasets/sentiment). Precision, recall, F1-measure for all the tasks will be computed automatically by a tool that will be available for download so that each participant will be able assess their methods and make sure the output produced by their system is in compliance with the input required by the script.
+Systems will be evaluated against a testing dataset that will be annotated using a crowd sourcing tool. Participants are recommended to train and/or test their own systems using the [Blitzer Dataset](http://cs.jhu.edu/~mdredze/datasets/sentiment). Precision, recall, F1-measure for all the tasks will be computed automatically by a tool that will be available for download so that each participant will be able assess their methods and make sure the output produced by their system is in compliance with the input required by the script.
 
 
 ###Input and output format
@@ -130,9 +130,10 @@ We propose to award systems based on two criteria judged separately:
 
 1. Subjective: the system with the highest average score in items 1-4 above; this will contribute to the overall judgement for 20%.
 
+
 2. Objective: the system with the highest score in precision, recall and F-measure analysis; this will contribute to the overall judgement for 80%.
 
-After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest scores within the subjective evaluation and a number of systems with the highest scores within the objective evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the winners.
+After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the final standing.
 
 ###How to Participate
 The following information has to be provided:
