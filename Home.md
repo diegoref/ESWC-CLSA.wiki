@@ -32,13 +32,13 @@ The submitted systems must provide an output according to Semantic Web standards
 ### Tasks
 The Concept-Level Sentiment Analysis Challenge is defined in terms of different tasks. The first task is elementary whereas the others are more advanced. In order to be accepted for the challenge, each system has to deal with the first task.
 
-### Elementary Task: Polarity Detection
+### Task #1: Polarity Detection
 The basic task of the challenge is binary polarity detection. The proposed semantic opinion-mining engines will be assessed according to precision, recall and F-measure of detected polarity values (positive OR negative) for each review of the evaluation dataset. The problem of subjectivity detection is not addressed within this Challenge, hence participants can assume that there will be no neutral reviews.
 
-### Advanced Task #1: Aspect-Based Sentiment Analysis
+### Task #2: Aspect-Based Sentiment Analysis
 The output of this Task will be a set of aspects of the reviewed product and a binary polarity value associated to each of such aspects. So, for example, while for the Elementary Task an overall polarity (positive or negative) is expected for a review about a mobile phone, this Task requires a set of aspects (such as ‘speaker’, ‘touchscreen’, ‘camera’, etc.) and a polarity value (positive OR negative) associated with each of such aspects. Engines will be assessed according to both aspect extraction and aspect polarity detection using precision, recall and F-measure similarly as performed during the first Concept-Level Sentiment Analysis Challenge held during ESWC2014 and re-proposed at SemEval 2015 [Task12](http://www.alt.qcri.org/semeval2015/task12/).
 
-### Advanced Task #2: Frame entities Identification
+### Task #3: Frame entities Identification
 The Challenge focuses on sentiment analysis at concept-level. This means that the proposed engines must work beyond word/syntax level, hence addressing a concepts/semantics perspective. This task will evaluate the capability of the proposed systems to identify the objects involved in a typical opinion frame according to their role: holders, topics, opinion concepts (i.e. terms referring to highly polarised concepts). For example, in a sentence such as _The mayor is loved by the people in the city, but he has been criticized by the state government_ (taken from Sentiment Analysis and Opinion Mining, Bing Liu, 2012), an approach should be able to identify that the people and state government are the opinion holders, is loved and has been criticized represent the opinion concepts, _The mayor_ identifies a topic of the opinion. The proposed engines will be evaluated according to precision, recall and F-measure.
 
 ### Evaluation
@@ -64,7 +64,7 @@ Systems will be evaluated against a testing dataset which will be released after
 ###Input and output format
 Below, the input and output formats for the different tasks are presented. Both the input and the output syntaxes (presented in the next section) have been inspired to the ones used in the SemEval 2015 Workshop.
 
-###Elementary Task
+### Task #1
 ```xml
     <review rid="348" polarity="positive">
         Most everything is fine with this machine: speed, capacity, build.
@@ -80,7 +80,7 @@ Below, the input and output formats for the different tasks are presented. Both 
 
 In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
 
-###Advanced Task #1
+### Task #2
 ```xml
     <sentence id="348:0">
         <text>Most everything is fine with this machine: speed, 
@@ -108,7 +108,7 @@ In the training set every attributes will be filled, while in the test set, the 
 
 In the training set every attributes will be filled, while in the test set, the “Opinions” tag will be empty and it must be completed by the participant.
 
-###Advanced Task #2
+### Task #3
 ```xml
     <sentence id="348:0">
         <text>Last night at the theatre I remember John
