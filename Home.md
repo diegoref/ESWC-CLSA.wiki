@@ -21,8 +21,11 @@ publicly accessible, password must be provided for reviewers. A short set of ins
 Papers are submitted in PDF format via the [challenge's EasyChair submission pages](https://easychair.org/conferences/?conf=eswcclsa2015). 
 
 ### Possible Important Dates
-* **March 3, 2015, 23:59 CET**: Submission due
+* **March 3, 2015, 23:59 CET**: Challenge Paper Submission deadline
 * **April 9, 2015, 23:59 CET**: Notification
+* **April 9, 2015, 23:59 CET**: Test data set published
+* **April 24, 2015, 23:59 CET**: Camera-ready papers deadline
+* **May 22, 2015, 23:59 CET**: Communicate to the Challenge Track Chairs the final results of the evaluation
 * **May 31 - June 4, 2015**: The Challenge takes place at ESWC-15
 
 ### Challenge Criteria
