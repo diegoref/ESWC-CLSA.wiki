@@ -129,14 +129,14 @@ In the training set every attributes will be filled, while in the test set, the 
 The output format is basically equivalent to the training set with the difference that the value for polarity, aspects and the associated polarity, holder, topics and oew will be automatically filled by the system.
 
 ###Judging and Prizes
-We propose to award systems based on two criteria judged separately:
+We propose two awards, one based on the subjective criteria and the other based on the objective criteria:
 
 1. Subjective: the system with the highest average score in items 1-4 above; 
 
 
 2. Objective: the system with the highest score in precision, recall and F-measure analysis.
 
-After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the final standing, combination of subjective and objective scores.
+After the first round of evaluation a list of runners up will be defined. A certain number of systems with the highest subjective evaluation and objective evaluation will be the finalists and will have to present their work in a conference session. The exact number will depend on the scores they get and on the Conference policy. They will have a slot of approximately 15 minutes. The judges will be present and will evaluate again the systems in more detail. The judges will then meet in private to discuss the entries and to determine the final standings, one for subjective and the other for objective scores.
 
 ###How to Participate
 The following information has to be provided:
