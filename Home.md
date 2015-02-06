@@ -43,7 +43,7 @@ The Challenge focuses on sentiment analysis at concept-level. This means that th
 
 ### Evaluation
 #### Subjective evaluation
-A subjective evaluation will be performed by the members of the Advisory Board.
+A subjective evaluation will be performed by three members of the Advisory Board.
 For each system, reviewers will give a numerical score within the range [1-10] and details motivating their choice. The scores will be given to the following aspects:
 
 1. Use of common-sense knowledge and semantics;
