@@ -21,7 +21,7 @@ publicly accessible, password must be provided for reviewers. A short set of ins
 Papers are submitted in PDF format via the [challenge's EasyChair submission pages](https://easychair.org/conferences/?conf=eswcclsa2015). 
 
 ### Possible Important Dates
-* **March <strikethrough>3</strikethrough>, 2015, 23:59 CET**: Challenge Paper Submission deadline
+* **March <strike>3</strike>, 2015, 23:59 CET**: Challenge Paper Submission deadline
 * **April 9, 2015, 23:59 CET**: Notification
 * **April 9, 2015, 23:59 CET**: Test data set published
 * **April 24, 2015, 23:59 CET**: Camera-ready papers deadline
