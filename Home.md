@@ -6,8 +6,6 @@
 ## News ##
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
-**1500 Euros has been secured for the final prizes!**
-
 The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area. 
 
 ###  Background and Relevance for the Semantic Web community
