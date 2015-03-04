@@ -1,3 +1,13 @@
+… co-located with: <a href="http://2015.eswc-conferences.org">Extended Semantic Web Conference 2015</a>
+
+… sponsored by: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.springer.com/"><img src="http://www.springer.com/spcom/sites/sgw/images/logo.png" width="200px" title="Sponsored by Springer" alt="Sponsored by Springer"/></a>
+
+
+## News ##
+**The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
+
+**1500 Euros has been secured for the final prizes!**
+
 The Concept-Level Sentiment Analysis Challenge is open to everyone from industry and academia working within the sentiment analysis area. 
 
 ###  Background and Relevance for the Semantic Web community
