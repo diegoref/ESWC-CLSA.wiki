@@ -79,44 +79,52 @@ Below, the input and output formats for the different tasks are presented. Both 
 ```xml
      <sentence id='17'>
              <text>
-             The long build-up given to their anticipated shoot out with Victor Frankenstein is a dead end.
+             The long build-up given to their anticipated shoot out with Victor 
+Frankenstein is a dead end.
              </text>
              <polarity>0</polarity>
          </sentence>
      <sentence id='18'>
              <text>
-             Koontz finds his footing in the final chapters, a Lovecraftian showdown between Frankenstein and his  artificial creations inside a series of tunnels beneath a dump.
+             Koontz finds his footing in the final chapters, a Lovecraftian 
+showdown between Frankenstein and his  artificial creations inside a 
+series of tunnels beneath a dump.
              </text>
              <polarity>1</polarity>
-    </sentence>`
+    </sentence>
 ```
 
 In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
 
 ### Task #2
 ```xml
-    <sentence id="348:0">
-        <text>Most everything is fine with this machine: speed, 
-        capacity, build.</text>
-        <Opinions>
-            <Opinion aspect="MACHINE" polarity="positive"/>
-            </Opinions>
-    </sentence>
-    <sentence id="348:1">
-        <text>The only thing I don’t understand is that the resolution of the
-            screen isn’t high enough for some pages, such as Yahoo!Mail.
-        </text>
-        <Opinions>
-            <Opinion aspect="SCREEN" polarity="negative"/>
-        </Opinions>
-    </sentence>
-    <sentence id="277:2">
-        <text>The screen takes some getting use to, because it is smaller than
-            the laptop.</text>
-        <Opinions>
-            <Opinion aspect="SCREEN" polarity="negative"/>
-        </Opinions>
-    </sentence>
+    <Review rid="1199480">
+        <sentences>
+            <sentence id="1199480:0">
+                <text>Not sure where the previous reviewer, lonk, dined, but 
+Saul is in a great neighborhood and has great food!</text>
+                <Opinions>
+                    <Opinion target="neighborhood" category="LOCATION#GENERAL" polarity="positive" from="74" to="86"/>
+                    <Opinion target="food" category="FOOD#QUALITY" polarity="positive" from="101" to="105"/>
+                </Opinions>
+            </sentence>
+            <sentence id="1199480:1">
+                <text>I've been there three times and have always had wonderful experiences.</text>
+                <Opinions>
+                    <Opinion target="NULL" category="RESTAURANT#GENERAL" polarity="positive" from="0" to="0"/>
+                </Opinions>
+            </sentence>
+            <sentence id="1199480:2">
+                <text>I'd highly recommend it for a special occasion -- it provides 
+and intimate setting and nice service.</text>
+                <Opinions>
+                    <Opinion target="setting" category="AMBIENCE#GENERAL" polarity="positive" from="75" to="82"/>
+                    <Opinion target="service" category="SERVICE#GENERAL" polarity="positive" from="92" to="99"/>
+                    <Opinion target="NULL" category="RESTAURANT#MISCELLANEOUS" polarity="positive" from="0" to="0"/>
+                </Opinions>
+            </sentence>
+        </sentences>
+    </Review>
 ```
 
 In the training set every attributes will be filled, while in the test set, the “Opinions” tag will be empty and it must be completed by the participant.
