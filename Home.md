@@ -77,16 +77,18 @@ Below, the input and output formats for the different tasks are presented. Both 
 
 ### Task #1
 ```xml
-    <review rid="348" polarity="positive">
-        Most everything is fine with this machine: speed, capacity, build.
-    </review>
-    <review rid="349" polarity="negative">
-        The only thing I don’t understand is that the resolution of the screen 
-        isn’t high enough for some pages, such as Yahoo!Mail.
-    </review>
-    <review rid="350" polarity="negative">
-       The screen takes some getting use to, because it is smaller than the laptop.
-    </review>`
+     <sentence id='17'>
+             <text>
+             The long build-up given to their anticipated shoot out with Victor Frankenstein is a dead end.
+             </text>
+             <polarity>0</polarity>
+         </sentence>
+     <sentence id='18'>
+             <text>
+             Koontz finds his footing in the final chapters, a Lovecraftian showdown between Frankenstein and his  artificial creations inside a series of tunnels beneath a dump.
+             </text>
+             <polarity>1</polarity>
+    </sentence>`
 ```
 
 In the training set every attributes will be filled, while in the test set, the “polarity” attribute will be set to “null” and it must be filled by the participant.
