@@ -138,16 +138,32 @@ In the training set every attributes will be filled, while in the test set, the 
 
 ### Task #3
 ```xml
-    <sentence id="348:0">
-        <text>Last night at the theatre I remember John
-            was disappointed with Mary to not have worn the ring 
-            he bought her</text>
-        <Frame>
-            <holder>John</holder>
-            <topic>Mary</topic>
-            <oew>was disappointed</oew>
-        </Frame>
-    </sentence>
+<sentence id='1'>
+  <text>
+    Robert thinks that Alex is a good and smart guy and Anna is a bad player.
+  </text>
+  <frame>
+    <holder value="Robert"/>
+    <topic value="Alex"/>
+    <opinion value="good">
+      <polarity>0.6</polarity>
+    </opinion>	
+  </frame>
+  <frame>
+    <holder value="Robert"/>
+    <topic value="Alex"/>
+    <opinion value="smart">
+      <polarity>0.7</polarity>
+    </opinion>
+  </frame>
+  <frame>
+    <holder value="Robert"/>
+    <topic value="Anna"/>
+    <opinion value="bad">
+      <polarity>-0.6</polarity>
+    </opinion>
+  </frame>
+</sentence>
 ```
 
 In the training set every attributes will be filled, while in the test set, the “Frame” tag will be empty and it must be completed by the participant.
