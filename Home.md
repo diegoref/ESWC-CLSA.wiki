@@ -104,23 +104,30 @@ In the training set every attributes will be filled, while in the test set, the 
         <text>Not sure where the previous reviewer, lonk, dined, but 
 Saul is in a great neighborhood and has great food!</text>
           <Opinions>
-            <Opinion target="neighborhood" category="LOCATION#GENERAL" polarity="positive" from="74" to="86"/>
-            <Opinion target="food" category="FOOD#QUALITY" polarity="positive" from="101" to="105"/>
+            <Opinion target="neighborhood" category="LOCATION#GENERAL" 
+            polarity="positive" from="74" to="86"/>
+            <Opinion target="food" category="FOOD#QUALITY" 
+            polarity="positive" from="101" to="105"/>
           </Opinions>
       </sentence>
       <sentence id="1199480:1">
-        <text>I've been there three times and have always had wonderful experiences.</text>
+        <text>I've been there three times and have always had 
+        wonderful experiences.</text>
           <Opinions>
-            <Opinion target="NULL" category="RESTAURANT#GENERAL" polarity="positive" from="0" to="0"/>
+            <Opinion target="NULL" category="RESTAURANT#GENERAL" 
+            polarity="positive" from="0" to="0"/>
           </Opinions>
       </sentence>
       <sentence id="1199480:2">
         <text>I'd highly recommend it for a special occasion -- it provides 
 and intimate setting and nice service.</text>
           <Opinions>
-            <Opinion target="setting" category="AMBIENCE#GENERAL" polarity="positive" from="75" to="82"/>
-            <Opinion target="service" category="SERVICE#GENERAL" polarity="positive" from="92" to="99"/>
-            <Opinion target="NULL" category="RESTAURANT#MISCELLANEOUS" polarity="positive" from="0" to="0"/>
+            <Opinion target="setting" category="AMBIENCE#GENERAL" 
+            polarity="positive" from="75" to="82"/>
+            <Opinion target="service" category="SERVICE#GENERAL" 
+            polarity="positive" from="92" to="99"/>
+            <Opinion target="NULL" category="RESTAURANT#MISCELLANEOUS" 
+            polarity="positive" from="0" to="0"/>
           </Opinions>
         </sentence>
       </sentences>
