@@ -30,7 +30,7 @@ Papers are submitted in PDF format via the [challenge's EasyChair submission pag
 
 ### Possible Important Dates
 * **May 8, 2015, 23:59 (Hawaii time)**: Challenge Paper Submission deadline
-* **~~March 27, 2015, 23:59 (Hawaii time)**: Challenge Paper Submission deadline~~
+~~* **~~March 27, 2015, 23:59 (Hawaii time)~~**: Challenge Paper Submission deadline~~
 * **April 9, 2015, 23:59 (Hawaii time)**: Notification
 * **April 24, 2015, 23:59 (Hawaii time)**: Camera-ready papers deadline
 * **May 25, 2015, 23:59 (Hawaii time)**: Test data set published
