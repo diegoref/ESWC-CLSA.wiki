@@ -147,21 +147,21 @@ In the training set every attributes will be filled, while in the test set, the 
     <holder value="Robert"/>
     <topic value="Alex"/>
     <opinion value="good">
-      <polarity>0.6</polarity>
+      <polarity>positive</polarity>
     </opinion>	
   </frame>
   <frame>
     <holder value="Robert"/>
     <topic value="Alex"/>
     <opinion value="smart">
-      <polarity>0.7</polarity>
+      <polarity>positive</polarity>
     </opinion>
   </frame>
   <frame>
     <holder value="Robert"/>
     <topic value="Anna"/>
     <opinion value="bad">
-      <polarity>-0.6</polarity>
+      <polarity>negative</polarity>
     </opinion>
   </frame>
 </sentence>
